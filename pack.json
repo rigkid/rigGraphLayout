@@ -1,0 +1,13 @@
+{
+  "name": "rigGraphLayout",
+  "url": "https://github.com/rigkid/rigGraphLayout.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Sugiyama layered DAG layout over variable-sized boxes (nodes + routed edge polylines). Zero UI / PDF deps.",
+  "dependencies": [],
+  "include_paths": [
+    "src"
+  ]
+}
