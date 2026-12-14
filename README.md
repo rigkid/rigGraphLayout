@@ -1,4 +1,4 @@
-# rigGraphLayout
+﻿# rigGraphLayout
 
 Layered Sugiyama DAG layout over variable-sized rectangular nodes (`width`, `height`) with routed edge polylines. Zero UI, GPU, or PDF dependencies.
 
@@ -33,3 +33,5 @@ Works for pack dependency maps (`examples/example-packTree`), Relay story/frame 
 ## Pi / rebuild cost
 
 Pure C++20 (~7 small source files), no external fetch, compiles in seconds on Raspberry Pi arm64 and desktop.
+
+[API/docs](https://rigkid.github.io/rigGraphLayout/)
